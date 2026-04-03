@@ -1,26 +1,13 @@
 <!doctype html>
-<html
-  lang="en"
-  translate="no"
->
+<html lang="en" translate="no">
   <head>
     <meta charset="UTF-8" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="/src/assets/vite.svg"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-    <meta
-      name="google"
-      content="notranslate"
-    />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
     <title>E-Commerce Admin</title>
     <script>
-      function safeStringParse(content = '{}') {
+      function safeStringParse(content = "{}") {
         try {
           return JSON.parse(content);
         } catch (err) {
@@ -28,19 +15,41 @@
         }
       }
 
-      window.authToken = safeStringParse('{authToken}');
-      window.orgSlug = safeStringParse('{orgSlug}');
-      window.orgId = safeStringParse('{orgId}');
-      window.memberId = safeStringParse('{memberId}');
+      window.authToken = safeStringParse(
+        '"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2N2EyMDgwY2M0MzkzZWFmNDVlYzAwMTgiLCJtZW1iZXJJZCI6IjY5YjkzYWYyZjFhYWU3N2Q3ZDA4OGU5MyIsImFjY291bnRJZCI6IjY4YmFmMDFiNGU2YTgzMmMxMDNhMmZjZiIsImFjY291bnRTbHVnIjoiZHBlY2hldjMiLCJwZXJtaXNzaW9ucyI6eyJsb2NhdGlvbnMiOltdfSwiaWF0IjoxNzgyMTE5NzkxLCJleHAiOjE3ODIyMDYxOTF9.XKm0cIyL5LSRAvcX4a7-94nCwYB6S619CM2L55EZJCQ"',
+      );
+      window.orgSlug = safeStringParse('"dpechev3"');
+      window.orgId = safeStringParse('"68baf01b4e6a832c103a2fcf"');
+      window.memberId = safeStringParse('"69b93af2f1aae77d7d088e93"');
     </script>
     <script type="module" crossorigin src="./assets/index-CxOQ3AXR.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/vendor-lodash-DZFJ3OT0.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-0rU7R1HW.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-mui-K9tMdnEw.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-core-BpuCzB2i.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-sentry-D2Me1sBy.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-luxon-B-mLO9FM.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DaC5zvju.css">
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="./assets/vendor-lodash-DZFJ3OT0.js"
+    />
+    <link rel="modulepreload" crossorigin href="./assets/vendor-0rU7R1HW.js" />
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="./assets/vendor-mui-K9tMdnEw.js"
+    />
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="./assets/vendor-core-BpuCzB2i.js"
+    />
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="./assets/vendor-sentry-D2Me1sBy.js"
+    />
+    <link
+      rel="modulepreload"
+      crossorigin
+      href="./assets/vendor-luxon-B-mLO9FM.js"
+    />
+    <link rel="stylesheet" crossorigin href="./assets/index-DaC5zvju.css" />
   </head>
 
   <body>
