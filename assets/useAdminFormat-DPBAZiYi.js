@@ -1,0 +1,1 @@
+import{k as o,aE as r}from"./index-BbLSpJIY.js";import"./vendor-0rU7R1HW.js";import"./vendor-lodash-DZFJ3OT0.js";const t="Organization data not available",e=()=>{const a=o();if(!a)throw new Error(t);return r(a)};export{e as u};

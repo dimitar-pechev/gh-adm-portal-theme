@@ -1,0 +1,1 @@
+import{a as s,r as n}from"./vendor-0rU7R1HW.js";const c=()=>{const e=s(),a=n.useRef({navigate:e});return n.useEffect(()=>{a.current.navigate=e},[e]),n.useCallback((t,r)=>{typeof t=="number"?a.current.navigate(t):a.current.navigate(t,r)},[])};export{c as u};

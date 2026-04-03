@@ -1,0 +1,1 @@
+import{D as m,j as l}from"./vendor-0rU7R1HW.js";import{l as r}from"./vendor-lodash-DZFJ3OT0.js";import{as as n}from"./vendor-core-BpuCzB2i.js";const p=({control:t,name:e,rules:s,switchProps:a,rndDataId:i})=>{const{field:o}=m({control:t,name:e,rules:s});return l.jsx(n,{"rnd-data-id":i,...r.omit(a,["checked"]),...r.omit(o,["ref"]),checked:!!o.value,inputRef:o.ref})};export{p as S};

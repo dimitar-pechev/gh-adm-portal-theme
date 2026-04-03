@@ -1,0 +1,1 @@
+import{j as p}from"./vendor-0rU7R1HW.js";import{ak as x}from"./vendor-core-BpuCzB2i.js";const e=({sx:s,tabs:o,pageContainerId:r,value:t,tabVariant:a,onChange:m})=>p.jsx(x,{sx:s,tabs:o,value:t,tabVariant:a,pageContainerId:r,onChange:m});export{e as T};
